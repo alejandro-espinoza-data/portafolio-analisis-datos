@@ -1,6 +1,3 @@
-# portafolio-analisis-datos
-Proyectos Profesionales sobre manejo herramientas de analissis de datos
-
 # 👋 Portafolio de Análisis de Datos - Alejandro Espinoza
 
 Bienvenido a mi portafolio profesional. Aquí presento proyectos prácticos enfocados en limpieza de datos, análisis de rentabilidad y visualización ejecutiva.
