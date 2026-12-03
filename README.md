@@ -16,7 +16,7 @@ Bienvenido a mi portafolio profesional. Aquí presento proyectos prácticos enfo
 
 ### 3. [Análisis Exploratorio y Rentabilidad Retail con Python](./Python_Analisis-datos)
 * **Herramientas:** Python, Pandas, NumPy y Matplotlib.
-* **Descripción:** Limpieza automatizada de datos, ingeniería de características 
+* **Descripción:** Limpieza automatizada de datos, ingeniería de características, segmentación por vendedor y visualización estadística de márgenes y descuentos.
 
 
 ### 4. [Consultas Analíticas y Casos de Negocio en SQL](./SQL_Analisis_Negocio)
