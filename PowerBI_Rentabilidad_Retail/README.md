@@ -6,10 +6,10 @@ Desarrollar un reporte interactivo de inteligencia de negocios sobre un dataset 
 
 ## 🖼️ Vistas del Dashboard
 
-![Resumen Ejecutivo](F11.mp4)
+![imagen demostrativa Dashboard](F13.gif)
 
 
-![Resumen Ejecutivo](F12.mp4)
+![imagen demostrativa Dashboard](F14.gif)
 
 
 
