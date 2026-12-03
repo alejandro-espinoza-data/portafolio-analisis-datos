@@ -8,3 +8,7 @@ Bienvenido a mi portafolio profesional. Aquí presento proyectos prácticos enfo
 * **Herramientas:** Microsoft Excel (Tablas Dinámicas, Funciones Condicionales, Lógica de Negocio, Dashboard Interactivo).
 * **Descripción:** Evaluación de ventas, márgenes por región, control de descuentos y auditoría de devoluciones para una cadena minorista.
 * 👉 **[Haz clic aquí para abrir el proyecto completo y ver el dashboard](./Excel_proyecto)**
+
+### 2. [Dashboard Ejecutivo de Rentabilidad y Operaciones Retail](./PowerBI_Rentabilidad_Retail)
+* **Herramientas:** Microsoft Power BI, Power Query (ETL), Modelado Dimensional (Esquema en Estrella) y DAX.
+* **Descripción:** Reporte interactivo de 2 páginas sobre +9,900 transacciones para analizar crecimiento interanual (YoY), impacto de descuentos en márgenes y tasas de devolución por región.
