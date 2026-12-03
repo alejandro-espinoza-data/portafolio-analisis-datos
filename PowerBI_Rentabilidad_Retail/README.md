@@ -23,22 +23,22 @@ Desarrollar un reporte interactivo de inteligencia de negocios sobre un dataset 
 * **Foco en Devoluciones:** La región **West** lidera el volumen total de ingresos ($725,457.82), pero presenta una tasa de devolución del **14.82%**, casi el doble del promedio nacional (**7.86%**).
 * **Estacionalidad:** Los picos máximos de ventas se concentran en **marzo, septiembre y el cierre de año (noviembre-diciembre)**.
 
-## 🖼️ Vistas del Dashboard
+## 🖼️ Vistas del Proyecto
 
 ### 1. Preparación, Limpieza de Datos
-![Resume](f1.png)
+![Vista 1](F1.png)
 
 ### 2. Limpieza de Datos nulos
-![Resume](f5.png)
+![Vista 2](F5.png)
 
 ### 3. Limpieza de Datos nulos - confirmación
-![Resume](f6.png)
+![Vista 3](F6.png)
 
 ### 4. Creación de nuevas Tablas
-![Resume](f7.png)
+![vista 4(F7.png)
 
 ### 5. Creación de nuevas columnas
-![Resume](f9.png)
+![Vista 5(F9.png)
 
 ### 6. Operaciones con variables
-![Resume](f10.png)
+![Vista 6](F10.png)
