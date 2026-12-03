@@ -12,3 +12,8 @@ Bienvenido a mi portafolio profesional. Aquí presento proyectos prácticos enfo
 ### 2. [Dashboard Ejecutivo de Rentabilidad y Operaciones Retail](./PowerBI_Rentabilidad_Retail)
 * **Herramientas:** Microsoft Power BI, Power Query (ETL), Modelado Dimensional (Esquema en Estrella) y DAX.
 * **Descripción:** Reporte interactivo de 2 páginas sobre +9,900 transacciones para analizar crecimiento interanual (YoY), impacto de descuentos en márgenes y tasas de devolución por región.
+
+
+### 3. [Análisis Exploratorio y Rentabilidad Retail con Python](./Python_Analisis_Superstore)
+* **Herramientas:** Python, Pandas, NumPy y Matplotlib.
+* **Descripción:** Limpieza automatizada de datos, ingeniería de características 
