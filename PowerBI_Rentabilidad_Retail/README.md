@@ -25,11 +25,20 @@ Desarrollar un reporte interactivo de inteligencia de negocios sobre un dataset 
 
 ## 🖼️ Vistas del Dashboard
 
-### 1. Resumen Ejecutivo y Rentabilidad
-![Resumen Ejecutivo](dashboard_pagina1.png)
+### 1. Preparación, Limpieza de Datos
+![Resume](f1.png)
 
-### 2. Operaciones, Vendedores y Logística
-![Operaciones y Logística](dashboard_pagina2.png)
+### 2. Limpieza de Datos nulos
+![Resume](f5.png)
 
-### 3. Modelo de Datos (Esquema en Estrella)
-![Modelo de Datos](modelo_estrella.png)
+### 3. Limpieza de Datos nulos - confirmación
+![Resume](f6.png)
+
+### 4. Creación de nuevas Tablas
+![Resume](f7.png)
+
+### 5. Creación de nuevas columnas
+![Resume](f9.png)
+
+### 6. Operaciones con variables
+![Resume](f10.png)
