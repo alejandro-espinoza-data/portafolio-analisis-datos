@@ -17,3 +17,8 @@ Bienvenido a mi portafolio profesional. Aquí presento proyectos prácticos enfo
 ### 3. [Análisis Exploratorio y Rentabilidad Retail con Python](./Python_Analisis_Superstore)
 * **Herramientas:** Python, Pandas, NumPy y Matplotlib.
 * **Descripción:** Limpieza automatizada de datos, ingeniería de características 
+
+
+### 4. [Consultas Analíticas y Casos de Negocio en SQL](./SQL_Analisis_Negocio)
+* **Herramientas:** SQL (Joins, CTEs, Window Functions, Agregaciones Condicionales).
+* **Descripción:** Solución de casos de negocio reales para detección de inactividad de clientes (Churn), tasas de éxito en pagos, rankings regionales por país y cumplimiento logístico.
